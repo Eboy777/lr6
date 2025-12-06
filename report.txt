@@ -1,0 +1,14 @@
+Валидные покупки: 26
+Ошибки: 6
+Общая сумма: 153.79
+По категориям:
+  entertainment: 28.20
+  food: 48.40
+  health: 11.50
+  home: 19.30
+  other: 12.99
+  transport: 33.40
+Топ-3 покупок:
+  Cinema ticket: 19.00
+  Taxi ride: 15.40
+  Metro card: 12.00
